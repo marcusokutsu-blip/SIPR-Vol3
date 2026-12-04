@@ -9,4 +9,4 @@ These notes are the public reading that matches the Critical Bench. They are not
 | [SIPR_Vol3_four_maps.md](SIPR_Vol3_four_maps.md) | The Klein group on the quartet. No fifth face |
 | [SIPR_Vol3_step_six_bound.md](SIPR_Vol3_step_six_bound.md) | The cell estimate, written as the missing line |
 
-Author of the volume: Marcus Scott Okutsu.
+Author of the volume: Marcus Scott Okutsu · Independent researcher · Fresno, California
